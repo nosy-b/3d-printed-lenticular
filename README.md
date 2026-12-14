@@ -2,7 +2,9 @@
 
 Print files and Bambu Studio presets to 3D-print a glasses-free 3D lenticular lens sheet in **2 layers of clear PETG** (`~1.23 mm` lens pitch).
 
-![3D-Printed Lenticular Display Test](./lenticular_Calibration_Test.gif)
+<p align="center">
+  <img src="./lenticular_Calibration_Test.gif" alt="3D-Printed Lenticular Display Test" width="400" />
+</p>
 
 ## Files
 
